@@ -4,7 +4,7 @@ Conversor simples feito em Python para converter entre Krona (Ouro, Prata, Xelim
 
 Criei esse programa tanto para facilitar as contas rápidas das minhas histórias quanto para praticar o que venho estudando em Python (dicionários, laços, tratamento de entradas e criação de interfaces gráficas com `customtkinter`).
 
-<img width="547" height="572" alt="image" src="https://github.com/user-attachments/assets/ac0e5d09-7b89-402b-a81e-f652aa8b476e" />
+<img width="340" alt="image" src="https://github.com/user-attachments/assets/ac0e5d09-7b89-402b-a81e-f652aa8b476e" />
 
 
 ## Valores de conversão
