@@ -73,7 +73,7 @@ def converter(event=None):
 # Alterna exibição do menu de moedas e limpa resultado
 def atualizar_visibilidade(escolha):
     if escolha == "KRONA ➔ DENAR":
-        menu_moeda.pack(pady=(10, 6), padx=20, fill="x")
+        menu_moeda.pack(before=campo_valor, pady=(10, 6), padx=20, fill="x")
     else:
         menu_moeda.pack_forget()
     label_resultado.configure(text="---", text_color=COR_TEXTO_SUAVE, font=("Consolas", 16))
