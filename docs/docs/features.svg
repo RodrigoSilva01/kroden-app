@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="840" height="156" viewBox="0 0 840 156">
+
+  <g fill="#14161F" stroke="#2A2D3D">
+    <rect x="1" y="1" width="413" height="74" rx="8"/>
+    <rect x="426" y="1" width="413" height="74" rx="8"/>
+    <rect x="1" y="81" width="413" height="74" rx="8"/>
+    <rect x="426" y="81" width="413" height="74" rx="8"/>
+  </g>
+
+  <!-- Currency conversion -->
+  <g transform="translate(19 26)"
+     stroke="#D4AF37" stroke-width="1.8"
+     fill="none" stroke-linecap="round"
+     stroke-linejoin="round">
+    <path d="M0 5H24L18 0 M24 19H0L6 24"/>
+  </g>
+
+  <!-- Change calculation -->
+  <g transform="translate(444 26)"
+     stroke="#D4AF37" stroke-width="1.8"
+     fill="none" stroke-linecap="round">
+    <ellipse cx="12" cy="5" rx="11" ry="5"/>
+    <path d="M1 5V19A11 5 0 0 0 23 19V5
+             M1 12A11 5 0 0 0 23 12"/>
+  </g>
+
+  <!-- Currency matrix -->
+  <g transform="translate(19 106)"
+     stroke="#D4AF37" stroke-width="1.8"
+     fill="none">
+    <rect width="10" height="10" rx="1"/>
+    <rect x="14" width="10" height="10" rx="1"/>
+    <rect y="14" width="10" height="10" rx="1"/>
+    <rect x="14" y="14" width="10" height="10" rx="1"/>
+  </g>
+
+  <!-- Input validation -->
+  <g transform="translate(444 106)"
+     stroke="#D4AF37" stroke-width="1.8"
+     fill="none" stroke-linejoin="round"
+     stroke-linecap="round">
+    <path d="M12 0L23 5V14Q23 21 12 26
+             Q1 21 1 14V5Z
+             M6 13L10 17L18 9"/>
+  </g>
+
+  <!-- Titles -->
+  <g font-family="Arial, sans-serif"
+     font-size="16" fill="#E2E8F0">
+    <text x="59" y="31">Currency conversion</text>
+    <text x="484" y="31">Change calculation</text>
+    <text x="59" y="111">Currency matrix</text>
+    <text x="484" y="111">Input validation</text>
+  </g>
+
+  <!-- Descriptions -->
+  <g font-family="Arial, sans-serif"
+     font-size="14" fill="#A8B0BC">
+    <text x="59" y="54">Convert Kronas into Denars.</text>
+    <text x="484" y="54">Break down values into coins.</text>
+    <text x="59" y="134">Compare currency equivalents.</text>
+    <text x="484" y="134">Handle invalid and negative values.</text>
+  </g>
+
+</svg>
