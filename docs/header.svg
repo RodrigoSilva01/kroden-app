@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="840" height="115" viewBox="0 0 840 115">
+
+  <text x="420" y="53"
+        text-anchor="middle"
+        font-family="monospace"
+        font-size="44"
+        font-weight="bold"
+        letter-spacing="15"
+        fill="#D4AF37">KRODEN</text>
+
+  <text x="420" y="81"
+        text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-size="13"
+        letter-spacing="4"
+        fill="#A8B0BC">FICTIONAL CURRENCY EXCHANGE</text>
+
+  <path d="M290 103H404 M436 103H550"
+        stroke="#D4AF37" opacity=".5"/>
+
+  <path d="M420 97L426 103L420 109L414 103Z"
+        fill="#E11D48"/>
+
+</svg>
