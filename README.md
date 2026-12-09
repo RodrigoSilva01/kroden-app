@@ -67,15 +67,8 @@ python src/main.py
 ## Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,git,github&theme=dark" alt="Python, Git and GitHub"/>
+  <img src="./docs/tech-stack.svg" width="100%" alt="Python: core logic and currency calculations; CustomTkinter: graphical user interface; PyInstaller: application packaging; Git: version control"/>
 </p>
-
-| Technology | Purpose |
-| :--- | :--- |
-| Python | Currency calculations and application logic |
-| CustomTkinter | Graphical user interface |
-| PyInstaller | Application packaging |
-| Git | Version control |
 
 ## Roadmap
 
