@@ -1,46 +1,39 @@
 <div align="center">
+  <img src="./docs/header.svg" width="100%" alt="KroDen — Fictional Currency Exchange"/>
 
-# K R O D E N
+  ![Python](https://img.shields.io/badge/Python-14161F?style=flat-square&logo=python&logoColor=D4AF37)
+  ![CustomTkinter](https://img.shields.io/badge/CustomTkinter-14161F?style=flat-square)
+  ![Release](https://img.shields.io/github/v/release/RodrigoSilva01/kroden-app?style=flat-square&color=E11D48&labelColor=14161F)
+  ![License](https://img.shields.io/badge/License-MIT-14161F?style=flat-square)
+  ![Windows](https://img.shields.io/badge/Platform-Windows-14161F?style=flat-square)
 
-**Fictional Currency Exchange**
+  A desktop currency exchange tool for fictional economies and worldbuilding.
 
-![Python](https://img.shields.io/badge/Python-14161F?style=flat-square&logo=python&logoColor=D4AF37)
-![CustomTkinter](https://img.shields.io/badge/CustomTkinter-14161F?style=flat-square)
-![Release](https://img.shields.io/github/v/release/RodrigoSilva01/kroden-app?style=flat-square&color=E11D48&labelColor=14161F)
-![License](https://img.shields.io/badge/License-MIT-14161F?style=flat-square)
-![Platform](https://img.shields.io/badge/Platform-Windows-14161F?style=flat-square)
-
-A desktop currency exchange tool designed for fictional economies and worldbuilding.
-
-[**Download**](https://github.com/RodrigoSilva01/kroden-app/releases/latest)
- ·
-[Releases](https://github.com/RodrigoSilva01/kroden-app/releases)
- ·
-[Report an issue](https://github.com/RodrigoSilva01/kroden-app/issues)
+  [**Download**](https://github.com/RodrigoSilva01/kroden-app/releases/latest)
+  ·
+  [Releases](https://github.com/RodrigoSilva01/kroden-app/releases)
+  ·
+  [Issues](https://github.com/RodrigoSilva01/kroden-app/issues)
 
 </div>
-
----
 
 ## Overview
 
-**KroDen** is a Python-based desktop application designed to simplify currency conversions within fictional worlds.
+KroDen is a Python-based desktop application designed to simplify currency conversions within fictional worlds.
 
-Originally created as a personal worldbuilding tool, the project also serves as a practical exploration of programming logic, monetary systems and graphical user interfaces.
+Originally developed as a personal worldbuilding tool, it combines programming, monetary systems and graphical user interfaces.
 
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/ac0e5d09-7b89-402b-a81e-f652aa8b476e" width="400" alt="KroDen application interface" />
-</div>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ac0e5d09-7b89-402b-a81e-f652aa8b476e" width="400" alt="KroDen application interface"/>
+</p>
 
 ## Features
 
-- **Currency conversion** — Convert Kronas into Denars.
-- **Change calculation** — Break down monetary values into physical coins.
-- **Currency matrix** — Display equivalent values for each currency.
-- **Input validation** — Handle invalid and negative values.
-- **Decimal support** — Accept decimal separators using dots or commas.
-- **Keyboard shortcut** — Execute conversions by pressing Enter.
-- **Dark interface** — A custom interface inspired by cyberpunk aesthetics.
+<p align="center">
+  <img src="./docs/features.svg" width="100%" alt="Currency conversion, change calculation, currency matrix and input validation"/>
+</p>
+
+Additional features include decimal input support, keyboard shortcuts and a custom dark interface inspired by cyberpunk aesthetics.
 
 ## Exchange rates
 
@@ -55,78 +48,51 @@ Originally created as a personal worldbuilding tool, the project also serves as 
 
 ### Windows executable
 
-1. Visit the [latest release](https://github.com/RodrigoSilva01/kroden-app/releases/latest).
-2. Download the ZIP archive.
-3. Extract all files.
-4. Run `KroDen.exe`.
+1. Download the [latest release](https://github.com/RodrigoSilva01/kroden-app/releases/latest).
+2. Extract all files.
+3. Run `KroDen.exe`.
 
-Keep the `_internal` directory alongside the executable.
-
-Python is not required when using the standalone executable.
+> Keep the `_internal` directory alongside the executable. Python is not required when using the Windows executable.
 
 ### Running from source
 
-Requirements:
-
-- Python 3
-- Git
+Requires Python 3 and Git.
 
 ```bash
 git clone https://github.com/RodrigoSilva01/kroden-app.git
 cd kroden-app
-
 pip install -r requirements.txt
-
 python src/main.py
 ```
 
 ## Tech stack
 
-![Python](https://img.shields.io/badge/Python-14161F?style=for-the-badge&logo=python&logoColor=D4AF37)
-![CustomTkinter](https://img.shields.io/badge/CustomTkinter-14161F?style=for-the-badge)
-![PyInstaller](https://img.shields.io/badge/PyInstaller-14161F?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-14161F?style=for-the-badge&logo=git&logoColor=E11D48)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,git,github&theme=dark" alt="Python, Git and GitHub"/>
+</p>
 
 | Technology | Purpose |
 | :--- | :--- |
-| Python | Core logic and currency calculations |
+| Python | Currency calculations and application logic |
 | CustomTkinter | Graphical user interface |
 | PyInstaller | Application packaging |
 | Git | Version control |
-
-## Learning objectives
-
-This project was created to explore and improve my understanding of:
-
-- Programming logic and functions
-- Dictionaries and data structures
-- Input validation and exception handling
-- Graphical user interface development
-- Application packaging and distribution
 
 ## Roadmap
 
 - [x] Currency conversion
 - [x] Graphical user interface
-- [x] Change calculation
-- [x] Currency equivalence matrix
+- [x] Change calculation and currency matrix
 - [x] Windows executable
-- [ ] Code refactoring and modularization
+- [ ] Code modularization
 - [ ] Automated testing
-- [ ] Custom currency systems
 
 ## License
 
-This project is released under the MIT License.
+Released under the [MIT License](./LICENSE).
 
-See the [LICENSE](./LICENSE) file for details.
-
----
-
-<div align="center">
-
-**KRODEN**
-
-<sub>Developed by <a href="https://github.com/RodrigoSilva01">Rodrigo Silva</a></sub>
-
-</div>
+<p align="center">
+  <a href="https://github.com/RodrigoSilva01">
+    <img src="./docs/footer.svg" width="100%" alt="Developed by Rodrigo Silva"/>
+  </a>
+</p>
