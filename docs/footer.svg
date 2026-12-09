@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="840" height="45" viewBox="0 0 840 45">
+
+  <path d="M0 8H400 M440 8H840"
+        stroke="#D4AF37" opacity=".4"/>
+
+  <path d="M420 2L426 8L420 14L414 8Z"
+        fill="#E11D48"/>
+
+  <text x="420" y="35"
+        text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-size="11"
+        letter-spacing="2"
+        fill="#8B949E">DEVELOPED BY RODRIGO SILVA</text>
+
+</svg>
