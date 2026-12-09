@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="840" height="166" viewBox="0 0 840 166">
+
+  <!-- Card backgrounds -->
+  <g fill="#14161F" stroke="#2A2D3D">
+    <rect x="1" y="1" width="413" height="78" rx="8"/>
+    <rect x="426" y="1" width="413" height="78" rx="8"/>
+    <rect x="1" y="86" width="413" height="78" rx="8"/>
+    <rect x="426" y="86" width="413" height="78" rx="8"/>
+  </g>
+
+  <!-- Python icon -->
+  <g transform="translate(19 28)"
+     stroke="#D4AF37" stroke-width="1.8"
+     fill="none" stroke-linecap="round"
+     stroke-linejoin="round">
+
+    <path d="M8 2L0 12L8 22
+             M18 2L26 12L18 22
+             M16 0L10 24"/>
+  </g>
+
+  <!-- CustomTkinter icon -->
+  <g transform="translate(444 28)"
+     stroke="#D4AF37" stroke-width="1.8"
+     fill="none" stroke-linecap="round"
+     stroke-linejoin="round">
+
+    <rect width="26" height="24" rx="3"/>
+    <path d="M0 7H26 M4 3.5H5 M9 3.5H10"/>
+  </g>
+
+  <!-- PyInstaller icon -->
+  <g transform="translate(19 113)"
+     stroke="#D4AF37" stroke-width="1.8"
+     fill="none" stroke-linecap="round"
+     stroke-linejoin="round">
+
+    <path d="M13 0L26 7V21L13 28L0 21V7Z
+             M0 7L13 14L26 7
+             M13 14V28
+             M6 3.5L19 10.5"/>
+  </g>
+
+  <!-- Git icon -->
+  <g transform="translate(444 113)"
+     stroke="#D4AF37" stroke-width="1.8"
+     fill="none" stroke-linecap="round"
+     stroke-linejoin="round">
+
+    <path d="M5 3V24 M5 16C5 9 22 17 22 3"/>
+
+    <circle cx="5" cy="3" r="3" fill="#14161F"/>
+    <circle cx="5" cy="24" r="3" fill="#14161F"/>
+    <circle cx="22" cy="3" r="3" fill="#14161F"/>
+  </g>
+
+  <!-- Category labels -->
+  <g font-family="monospace"
+     font-size="9" letter-spacing="2"
+     fill="#D4AF37" opacity=".8">
+
+    <text x="62" y="24">LANGUAGE</text>
+    <text x="487" y="24">INTERFACE</text>
+    <text x="62" y="109">DISTRIBUTION</text>
+    <text x="487" y="109">DEVELOPMENT</text>
+  </g>
+
+  <!-- Technology names -->
+  <g font-family="Arial, sans-serif"
+     font-size="17" font-weight="600"
+     fill="#E2E8F0">
+
+    <text x="62" y="45">Python</text>
+    <text x="487" y="45">CustomTkinter</text>
+    <text x="62" y="130">PyInstaller</text>
+    <text x="487" y="130">Git</text>
+  </g>
+
+  <!-- Descriptions -->
+  <g font-family="Arial, sans-serif"
+     font-size="13" fill="#A8B0BC">
+
+    <text x="62" y="65">Core logic &amp; currency calculations</text>
+    <text x="487" y="65">Graphical user interface</text>
+    <text x="62" y="150">Application packaging</text>
+    <text x="487" y="150">Version control</text>
+  </g>
+
+</svg>
