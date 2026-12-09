@@ -19,13 +19,11 @@
 
 ## Overview
 
-KroDen is a Python-based desktop application designed to simplify currency conversions within fictional worlds.
+**KroDen** is a Python-based desktop application designed to simplify currency conversions within fictional worlds.
 
-Originally developed as a personal worldbuilding tool, it combines programming, monetary systems and graphical user interfaces.
+The application converts Gold Kronas, Silver Kronas, Xelims and Copper Coins into Denars (Đ), while providing change calculations and currency equivalence comparisons.
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/ac0e5d09-7b89-402b-a81e-f652aa8b476e" width="400" alt="KroDen application interface"/>
-</p>
+Originally developed as a personal worldbuilding tool, KroDen combines programming, fictional monetary systems and graphical user interface development.
 
 ## Features
 
@@ -37,12 +35,13 @@ Additional features include decimal input support, keyboard shortcuts and a cust
 
 ## Exchange rates
 
-| Currency | Value in Denars (Đ) |
-| :--- | ---: |
-| Gold Krona | 200.00 |
-| Silver Krona | 10.00 |
-| Xelim | 1.00 |
-| Copper | 0.10 |
+<p align="center">
+  <img src="./docs/exchange-rates.svg" width="100%" alt="Gold Krona: 200 Denars; Silver Krona: 10 Denars; Xelim: 1 Denar; Copper Coin: 0.10 Denar"/>
+</p>
+
+<p align="center">
+  <sub>All exchange rates are expressed in Denars (Đ), the reference currency of the fictional monetary system.</sub>
+</p>
 
 ## Getting started
 
