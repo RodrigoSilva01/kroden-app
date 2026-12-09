@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="840" height="170" viewBox="0 0 840 170">
+
+  <!-- Card backgrounds -->
+  <g fill="#14161F" stroke="#2A2D3D">
+    <rect x="1" y="1" width="202" height="166" rx="8"/>
+    <rect x="213" y="1" width="202" height="166" rx="8"/>
+    <rect x="425" y="1" width="202" height="166" rx="8"/>
+    <rect x="637" y="1" width="202" height="166" rx="8"/>
+  </g>
+
+  <!-- Gold Krona -->
+  <g transform="translate(102 36)" stroke="#D4AF37">
+    <circle r="22" fill="#D4AF37" fill-opacity=".07"
+            stroke-width="1.6"/>
+    <circle r="17" fill="none" stroke-opacity=".4"/>
+    <text y="6" text-anchor="middle"
+          font-family="Georgia, serif" font-size="19"
+          fill="#D4AF37" stroke="none">G</text>
+  </g>
+
+  <!-- Silver Krona -->
+  <g transform="translate(314 36)" stroke="#C0C0C0">
+    <circle r="22" fill="#C0C0C0" fill-opacity=".07"
+            stroke-width="1.6"/>
+    <circle r="17" fill="none" stroke-opacity=".4"/>
+    <text y="6" text-anchor="middle"
+          font-family="Georgia, serif" font-size="19"
+          fill="#C0C0C0" stroke="none">S</text>
+  </g>
+
+  <!-- Xelim -->
+  <g transform="translate(526 36)" stroke="#8B949E">
+    <circle r="22" fill="#8B949E" fill-opacity=".07"
+            stroke-width="1.6"/>
+    <circle r="17" fill="none" stroke-opacity=".4"/>
+    <text y="6" text-anchor="middle"
+          font-family="Georgia, serif" font-size="19"
+          fill="#8B949E" stroke="none">X</text>
+  </g>
+
+  <!-- Copper Coin -->
+  <g transform="translate(738 36)" stroke="#B87333">
+    <circle r="22" fill="#B87333" fill-opacity=".07"
+            stroke-width="1.6"/>
+    <circle r="17" fill="none" stroke-opacity=".4"/>
+    <text y="6" text-anchor="middle"
+          font-family="Georgia, serif" font-size="19"
+          fill="#B87333" stroke="none">C</text>
+  </g>
+
+  <!-- Currency names -->
+  <g font-family="Arial, sans-serif"
+     font-size="16" fill="#E2E8F0"
+     text-anchor="middle">
+
+    <text x="102" y="84">Gold Krona</text>
+    <text x="314" y="84">Silver Krona</text>
+    <text x="526" y="84">Xelim</text>
+    <text x="738" y="84">Copper Coin</text>
+
+  </g>
+
+  <!-- Dividers -->
+  <g opacity=".2">
+    <path d="M26 98H178" stroke="#D4AF37"/>
+    <path d="M238 98H390" stroke="#C0C0C0"/>
+    <path d="M450 98H602" stroke="#8B949E"/>
+    <path d="M662 98H814" stroke="#B87333"/>
+  </g>
+
+  <!-- Exchange values -->
+  <g font-family="monospace"
+     font-size="24" text-anchor="middle">
+
+    <text x="102" y="126" fill="#D4AF37">Đ 200.00</text>
+    <text x="314" y="126" fill="#C0C0C0">Đ 10.00</text>
+    <text x="526" y="126" fill="#8B949E">Đ 1.00</text>
+    <text x="738" y="126" fill="#B87333">Đ 0.10</text>
+
+  </g>
+
+  <!-- Labels -->
+  <g font-family="monospace" font-size="10"
+     letter-spacing="1.8" text-anchor="middle"
+     fill="#8B949E">
+
+    <text x="102" y="150">EXCHANGE VALUE</text>
+    <text x="314" y="150">EXCHANGE VALUE</text>
+    <text x="526" y="150">EXCHANGE VALUE</text>
+    <text x="738" y="150">EXCHANGE VALUE</text>
+
+  </g>
+
+</svg>
